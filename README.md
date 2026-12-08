@@ -7,7 +7,7 @@
 
 <!-- TYPING ANIMATION -->
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Building+Full+Stack+Applications;Exploring+AI+%26+LLM+Integrations;SAP+Finance+Module+Developer;B.Tech+CSE+%40+SMVEC+%7C+CGPA+8.41;Former+Pondicherry+U-17+Football+Player" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Building+Full+Stack+Applications;Exploring+AI+%26+LLM+Integrations;SAP+Finance+Module+Developer;B.Tech+CSE%2C+Class+of+2027;Former+Pondicherry+U-17+Football+Player" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -29,11 +29,12 @@
 
 ## About Me
 
+Open to on-site software internships in Puducherry.
+
 ```typescript
   name:       SIDDHARTH B,
   role:       Full Stack Developer & AI Engineer,
-  education:  B.Tech CSE @ SMVEC, Puducherry,
-  cgpa:       8.41/10,
+  education:  B.Tech CSE, Class of 2027 @ SMVEC, Puducherry,
   location:   Puducherry, India,
   sport:      Former Pondicherry U-17 National Football Player (2019),
 
@@ -262,7 +263,7 @@ Represented Pondicherry at national-level U-17 football. The same competitive dr
 
 | Degree | Institution | Score | Year |
 |---|---|---|---|
-| B.Tech CSE | Sri Manakula Vinayagar Engineering College, Puducherry | 8.41 CGPA | 2023–2027 |
+| B.Tech CSE | Sri Manakula Vinayagar Engineering College, Puducherry |  | 2023–2027 |
 | HSC (XII) | Nivedha Matric. Higher Secondary School | 525/600 · 87.5% | 2022–2023 |
 | SSLC (X) | Jeevanandam Govt. Higher Secondary School | 85% | 2020–2021 |
 
