@@ -1,16 +1,6 @@
 <div align="center">
-
-<!-- ANIMATED HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=SIDDHARTH%20B&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Engineer%20%7C%20Football%20Player&descAlignY=58&descSize=18&animation=fadeIn"/>
-
+  <img width="100%" src="./assets/siddharth-signal.svg" alt="Siddharth B, full-stack development, AI and IoT. B.Tech CSE, Class of 2027, Puducherry." />
 </div>
-
-<!-- TYPING ANIMATION -->
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Building+Full+Stack+Applications;Exploring+AI+%26+LLM+Integrations;SAP+Finance+Module+Developer;B.Tech+CSE%2C+Class+of+2027;Former+Pondicherry+U-17+Football+Player" alt="Typing SVG" />
-</div>
-
-<br/>
 
 <!-- BADGES ROW -->
 <div align="center">
