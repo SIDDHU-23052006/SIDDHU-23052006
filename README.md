@@ -19,6 +19,8 @@
 
 ## About Me
 
+<p align="center"><img width="100%" loading="lazy" src="./assets/profile-motion/about.svg" alt="" /></p>
+
 Open to on-site software internships in Puducherry.
 
 ```typescript
@@ -37,6 +39,8 @@ Open to on-site software internships in Puducherry.
 ---
 
 ## Live Project Spotlight
+
+<p align="center"><img width="100%" loading="lazy" src="./assets/profile-motion/spotlight.svg" alt="" /></p>
 
 <div align="center">
 
@@ -58,6 +62,8 @@ Open to on-site software internships in Puducherry.
 ---
 
 ## Tech Stack
+
+<p align="center"><img width="100%" loading="lazy" src="./assets/profile-motion/stack.svg" alt="" /></p>
 
 ### Languages
 <p align="left">
@@ -91,6 +97,8 @@ Open to on-site software internships in Puducherry.
 ---
 
 ## Internship Experience
+
+<p align="center"><img width="100%" loading="lazy" src="./assets/profile-motion/experience.svg" alt="" /></p>
 
 <table>
 <tr>
@@ -127,6 +135,8 @@ Open to on-site software internships in Puducherry.
 ---
 
 ## Featured Projects
+
+<p align="center"><img width="100%" loading="lazy" src="./assets/profile-motion/projects.svg" alt="" /></p>
 
 <table>
 <tr>
@@ -187,6 +197,8 @@ Open to on-site software internships in Puducherry.
 
 ## Achievements & Competitions
 
+<p align="center"><img width="100%" loading="lazy" src="./assets/profile-motion/achievements.svg" alt="" /></p>
+
 <div align="center">
 
 | Award | Event | Venue |
@@ -212,6 +224,8 @@ Open to on-site software internships in Puducherry.
 
 ## Beyond the Code
 
+<p align="center"><img width="100%" loading="lazy" src="./assets/profile-motion/beyond.svg" alt="" /></p>
+
 <div align="center">
 
 > **"The discipline I learned on the football field — consistency, teamwork, pressure performance — shaped how I build software."**
@@ -224,6 +238,8 @@ Represented Pondicherry at national-level U-17 football. The same competitive dr
 ---
 
 ## GitHub Statistics
+
+<p align="center"><img width="100%" loading="lazy" src="./assets/profile-motion/statistics.svg" alt="" /></p>
 
 <div align="center">
 
@@ -241,6 +257,8 @@ Represented Pondicherry at national-level U-17 football. The same competitive dr
 
 ## Activity Graph
 
+<p align="center"><img width="100%" loading="lazy" src="./assets/profile-motion/activity.svg" alt="" /></p>
+
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=SIDDHU-23052006&theme=tokyo-night&bg_color=0D1117&color=A78BFA&line=7C3AED&point=F59E0B&hide_border=true"/>
@@ -251,6 +269,8 @@ Represented Pondicherry at national-level U-17 football. The same competitive dr
 
 ## Education
 
+<p align="center"><img width="100%" loading="lazy" src="./assets/profile-motion/education.svg" alt="" /></p>
+
 | Degree | Institution | Score | Year |
 |---|---|---|---|
 | B.Tech CSE | Sri Manakula Vinayagar Engineering College, Puducherry |  | 2023–2027 |
@@ -260,6 +280,8 @@ Represented Pondicherry at national-level U-17 football. The same competitive dr
 ---
 
 ## Current Goals
+
+<p align="center"><img width="100%" loading="lazy" src="./assets/profile-motion/goals.svg" alt="" /></p>
 
 ```
 - Master Advanced Java & System Design
@@ -272,6 +294,8 @@ Represented Pondicherry at national-level U-17 football. The same competitive dr
 ---
 
 ## Quote
+
+<p align="center"><img width="100%" loading="lazy" src="./assets/profile-motion/quote.svg" alt="" /></p>
 
 <div align="center">
 
@@ -287,6 +311,6 @@ Represented Pondicherry at national-level U-17 football. The same competitive dr
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer"/>
+<img width="100%" loading="lazy" src="./assets/profile-motion/outro.svg" alt="Thanks for visiting. See you in the next commit." />
 
 </div>

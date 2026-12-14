@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 96" width="960" height="96">
+<title>Live Project Spotlight</title>
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#14152d"/><stop offset=".65" stop-color="#12162a"/><stop offset="1" stop-color="#251941"/></linearGradient><pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#bd9cff" opacity=".15"/></pattern><clipPath id="clip"><rect x="1" y="1" width="958" height="94" rx="15"/></clipPath></defs>
+<style>.trace{stroke-dasharray:1;animation:draw 1.75s .18s cubic-bezier(.22,.6,.26,1) both}.pop,.tile,.bar{transform-box:fill-box;transform-origin:center;animation:pop .9s ease-out both}.p0{animation-delay:.26s}.p1{animation-delay:.5s}.p2{animation-delay:.75s}.p3{animation-delay:1s}.bar{transform-origin:center bottom;animation-name:bar}.sweep{transform-origin:786px 48px;animation:sweep 2.5s ease-in-out both}.rail{animation:rail 2.25s .2s ease-in-out both}.ball{animation:ball 2.35s ease-in-out both;transform-origin:780px 46px}.beam{animation:draw 2.6s .15s ease-out both;stroke-dasharray:1}
+@keyframes draw{from{stroke-dashoffset:1;opacity:.24}to{stroke-dashoffset:0;opacity:1}}
+@keyframes pop{0%,100%{transform:scale(1)}48%{transform:scale(1.32)}}
+@keyframes bar{from{transform:scaleY(.12);opacity:.33}to{transform:scaleY(1);opacity:1}}
+@keyframes sweep{from{transform:rotate(-100deg);opacity:.2}to{transform:rotate(0deg);opacity:1}}
+@keyframes rail{from{transform:translateX(-47px)}to{transform:translateX(34px)}}
+@keyframes ball{0%{transform:translate(-61px,12px) rotate(-110deg)}60%{transform:translate(45px,-10px) rotate(75deg)}100%{transform:translate(67px,4px) rotate(120deg)}}
+@media(prefers-reduced-motion:reduce){.trace,.pop,.tile,.bar,.sweep,.rail,.ball,.beam{animation:none!important}}</style>
+<g clip-path="url(#clip)" color="#bd9cff" font-family="ui-monospace, Consolas, monospace">
+<rect width="960" height="96" fill="url(#bg)"/>
+<path d="M568 0h392v96H510Z" fill="url(#dots)"/>
+<path d="M17 26v44" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".83"/>
+<path class="beam" pathLength="1" d="M34 95h858l31-13h35" fill="none" stroke="currentColor" stroke-opacity=".62" stroke-width="1.8"/>
+<text x="36" y="40" fill="currentColor" font-size="17" font-weight="700" letter-spacing="2">02 / LIVE NOW</text>
+<text x="36" y="68" fill="#f2efff" font-size="22" font-weight="650" font-family="system-ui,sans-serif">A signal from the build</text>
+<g fill="none" stroke="currentColor" stroke-opacity=".42"><circle cx="786" cy="48" r="33"/><circle cx="786" cy="48" r="22"/><circle cx="786" cy="48" r="11"/><path d="M750 48h72m-36-36v72"/></g><path class="sweep" d="M786 48V16a32 32 0 0 1 25 12Z" fill="currentColor" fill-opacity=".35"/><circle class="pop p2" cx="807" cy="33" r="4" fill="currentColor"/>
+</g><rect x="1" y="1" width="958" height="94" rx="15" fill="none" stroke="#bd9cff" stroke-opacity=".33" stroke-width="1.5"/>
+</svg>
